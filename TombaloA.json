@@ -1020,9 +1020,9 @@
       "id": "Q43203",
       "nome": "Clint Eastwood",
       "data_nascita": "1930-05-31",
-      "data_morte": null,
-      "status": "Vivo",
-      "stato_fonte": "Nessuna data di morte registrata: vivo per convenzione",
+      "data_morte": "2026-12-22",
+      "status": "Morto",
+      "stato_fonte": "Wikidata P570 con riferimenti",
       "genere": "Q6581097",
       "nazionalita": "Q30",
       "professione": "Q3282637|Q10800557|Q2526255|Q3427922|Q36834|Q28389|Q10798782|Q3455803|Q36180|Q15253558|Q177220|Q30185|Q33999|Q639669|Q82955",
@@ -1035,7 +1035,7 @@
       "immagine_autore": null,
       "immagine_licenza": null,
       "immagine_licenza_url": null,
-      "ultimo_controllo": "2026-12-18",
+      "ultimo_controllo": "2026-12-23",
       "views_mediana": 41796,
       "views_recenti": 1857,
       "views_periodo": "202312-202611",
@@ -36566,5 +36566,6 @@
       "filtro_nazionalita": "it",
       "filtro_ambito": "show"
     }
-  ]
+  ],
+  "ultimo_aggiornamento": "2026-12-23"
 }
