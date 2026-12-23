@@ -11,8 +11,10 @@ from pathlib import Path
 API = "https://www.wikidata.org/w/api.php"
 
 ARCHIVES = [
-    Path("TombaloA.json"),
-    Path("TombaloE.json")
+    Path("TombaloI.json"),
+    Path("TombaloE.json"),
+    Path("TombaloS.json"),
+    Path("TombaloF.json")
 ]
 
 HEADERS = {
